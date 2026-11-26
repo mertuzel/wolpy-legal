@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- Cache control -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion</title>
+
+  <style>
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background-color: #0B1020; color: #F9FAFB; line-height: 1.6; padding: 24px; -webkit-text-size-adjust: 100%; }
+    .container { max-width: 800px; margin: auto; }
+    .lang-switch { text-align: right; margin-bottom: 24px; font-size: 14px; }
+    .lang-switch button { background: none; border: none; color: #F9FAFB; cursor: pointer; margin-left: 8px; opacity: 0.6; font-size: inherit; padding: 8px 4px; }
+    .lang-switch button.active { opacity: 1; font-weight: 600; }
+    h1 { font-size: 28px; margin-bottom: 16px; }
+    h2 { font-size: 18px; margin-top: 24px; margin-bottom: 8px; }
+    h3 { font-size: 16px; margin-top: 18px; margin-bottom: 6px; }
+    p, li { opacity: 0.9; overflow-wrap: anywhere; }
+    p { margin-bottom: 16px; }
+    ul, ol { padding-left: 22px; margin: 0 0 16px; }
+    li { margin-bottom: 6px; }
+    a { color: #8FB3FF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { background: #12182E; padding: 1px 5px; border-radius: 6px; font-size: 0.92em; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: 16px; }
+    table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
+    th, td { border: 1px solid #26304F; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #12182E; }
+    .box { background-color: #12182E; padding: 16px; border-radius: 12px; margin-bottom: 16px; }
+    .box a { display: inline-block; margin: 2px 12px 2px 0; }
+    .hidden { display: none; }
+    .updated { margin-top: 40px; font-size: 12px; opacity: 0.5; }
+    mark.ph { background: #FFD54A; color: #1A1A1A; padding: 0 4px; border-radius: 4px; font-size: 0.85em; }
+    mark.flag { background: #3A2F0B; color: #FFD54A; padding: 0 4px; border-radius: 4px; font-style: italic; }
+    .draft-banner { background: #3A2F0B; color: #FFD54A; border: 1px solid #FFD54A; padding: 12px 14px; border-radius: 12px; margin-bottom: 20px; font-size: 14px; }
+    .annex { margin-top: 36px; padding-top: 12px; border-top: 1px solid #26304F; }
+    @media (max-width: 480px) { body { padding: 16px; } h1 { font-size: 24px; } }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="lang-switch">
+    <button id="btn-en">🇬🇧 English</button>
+    <button id="btn-tr">🇹🇷 Türkçe</button>
+  </div>
+
+  <!-- EN -->
+  <div id="content-en">
+    
+    <h1>Account &amp; Data Deletion</h1>
+<p><strong>How to delete your account:</strong> open Wolpy → Profile → <strong>Delete Account</strong> and confirm. This works for anonymous accounts and Sign in with Apple accounts. Accounts cannot be deleted from this website. Apple accounts re-confirm with Apple first. The app tells you that your wallet and remaining tokens (catalog and AI), favorites and AI wallpapers are permanently deleted and that tokens cannot be restored. If you have an active Premium subscription, it warns that <strong>deleting your account does not cancel the subscription</strong> and offers a Manage Subscription button.</p>
+<p><strong>What the deletion removes:</strong> your profile, token balances and token transaction history, favorites, AI wallpaper records and image files, notification device records and event history, and your Firebase sign-in account (for Sign in with Apple accounts the app also attempts to revoke the Apple sign-in authorization). It also sends a deletion request for your subscriber record to RevenueCat, which processes it. Locally cached images and your AI permission setting are cleared on your device.</p>
+<p><strong>If deletion does not finish:</strong> the app shows "Account deletion not finished" with a <strong>Finish deleting</strong> button. Retrying is safe. A small marker (user ID, environment and timestamps only) is kept so that a half-finished deletion cannot re-create the account; completed markers are removed 7 days after completion.</p>
+<p><strong>Not removed by deleting your account:</strong> your App Store subscription (cancel it in Apple Account → Subscriptions); data held by Google (Firebase Analytics, Crashlytics, Cloud Messaging, AdMob), and copies held by AI providers (Anthropic, OpenAI, Replicate), which are governed by those providers' own terms and settings; security events, which contain no user identifier.</p>
+<p><strong>Questions or data requests:</strong> write to <a href="mailto:wolpy.app@gmail.com">wolpy.app@gmail.com</a> (see the Privacy Policy and KVKK notice for your rights).</p>
+    <div class="box">
+      <strong>Legal &amp; support</strong><br>
+      <a data-page="privacy.html" href="privacy.html">Privacy Policy</a><a data-page="kvkk.html" href="kvkk.html">KVKK Notice</a><a data-page="terms.html" href="terms.html">Terms of Use</a><a data-page="subscription.html" href="subscription.html">Subscription Terms</a><a data-page="account-deletion.html" href="account-deletion.html">Account & Data Deletion</a><a data-page="support.html" href="support.html">Support</a>
+    </div>
+  </div>
+
+  <!-- TR -->
+  <div id="content-tr" class="hidden">
+    
+    <h1>Hesap ve Veri Silme</h1>
+<p><strong>Hesabınızı nasıl silersiniz:</strong> Wolpy'yi açın → Profil → <strong>Hesabı Sil</strong> ve onaylayın. Anonim hesaplar ve Apple ile Giriş hesapları için çalışır. Hesaplar bu web sitesinden silinemez. Apple hesapları önce Apple ile yeniden doğrulama yapar. Uygulama; cüzdanınızın ve kalan jetonlarınızın (katalog ve yapay zekâ), favorilerinizin ve yapay zekâ duvar kâğıtlarınızın kalıcı olarak silineceğini ve jetonların geri getirilemeyeceğini bildirir. Aktif Premium aboneliğiniz varsa <strong>hesabı silmenin aboneliği iptal etmediği</strong> konusunda uyarır ve Aboneliği Yönet düğmesi sunar.</p>
+<p><strong>Silme neleri kaldırır:</strong> profiliniz, jeton bakiyeleriniz ve jeton işlem geçmişiniz, favorileriniz, yapay zekâ duvar kâğıdı kayıtları ve görsel dosyaları, bildirim cihazı kayıtları ve olay geçmişiniz ile Firebase giriş hesabınız (Apple ile Giriş hesaplarında uygulama Apple oturum yetkisini iptal etmeyi de dener). Ayrıca abone kaydınız için RevenueCat'e silme talebi gönderilir; RevenueCat bunu işler. Cihazınızdaki önbelleğe alınmış görseller ve yapay zekâ izni ayarı temizlenir.</p>
+<p><strong>Silme tamamlanmazsa:</strong> uygulama "Hesap silme tamamlanmadı" mesajını ve <strong>Silmeyi tamamla</strong> düğmesini gösterir. Yeniden denemek güvenlidir. Yarım kalan silmenin hesabı yeniden oluşturmasını önlemek için küçük bir işaret (yalnızca kullanıcı kimliği, ortam ve zaman damgaları) tutulur; tamamlanan işaretler tamamlandıktan 7 gün sonra kaldırılır.</p>
+<p><strong>Hesap silmeyle kaldırılmayanlar:</strong> App Store aboneliğiniz (Apple Hesabı → Abonelikler'den iptal edin); Google'da tutulan veriler (Firebase Analytics, Crashlytics, Cloud Messaging, AdMob) ve yapay zekâ sağlayıcılarındaki (Anthropic, OpenAI, Replicate) kopyalar — bunlar sağlayıcıların kendi koşullarına ve ayarlarına tabidir; kullanıcı tanımlayıcısı içermeyen güvenlik olayları.</p>
+<p><strong>Sorular veya veri talepleri:</strong> <a href="mailto:wolpy.app@gmail.com">wolpy.app@gmail.com</a> adresine yazın (haklarınız için Gizlilik Politikası ve KVKK metnine bakın).</p>
+    <div class="box">
+      <strong>Yasal ve destek</strong><br>
+      <a data-page="privacy.html" href="privacy.html">Gizlilik Politikası</a><a data-page="kvkk.html" href="kvkk.html">KVKK Aydınlatma Metni</a><a data-page="terms.html" href="terms.html">Kullanım Koşulları</a><a data-page="subscription.html" href="subscription.html">Abonelik Koşulları</a><a data-page="account-deletion.html" href="account-deletion.html">Hesap ve Veri Silme</a><a data-page="support.html" href="support.html">Destek</a>
+    </div>
+  </div>
+
+  <div class="updated" id="updated-text"></div>
+
+</div>
+
+<script>
+const en = document.getElementById("content-en");
+const tr = document.getElementById("content-tr");
+const btnEn = document.getElementById("btn-en");
+const btnTr = document.getElementById("btn-tr");
+const updatedText = document.getElementById("updated-text");
+const DRAFT = false;
+const TITLES = { en: 'Account &amp; Data Deletion', tr: 'Hesap ve Veri Silme' };
+
+function setLinks(lang) {
+  document.querySelectorAll("a[data-page]").forEach(a => {
+    a.href = a.dataset.page + "?lang=" + lang;
+  });
+}
+
+function show(lang, save) {
+  const isEn = lang === "en";
+  en.classList.toggle("hidden", !isEn);
+  tr.classList.toggle("hidden", isEn);
+  btnEn.classList.toggle("active", isEn);
+  btnTr.classList.toggle("active", !isEn);
+  document.documentElement.lang = lang;
+  document.title = TITLES[lang];
+  updatedText.textContent = DRAFT ? (isEn ? "Draft — not for publication" : "Taslak — yayınlanamaz") : "";
+  setLinks(lang);
+  if (save) { try { localStorage.setItem("lang", lang); } catch (e) {} }
+}
+
+const urlLang = new URLSearchParams(window.location.search).get("lang");
+let initial = "en";
+if (urlLang === "tr" || urlLang === "en") {
+  initial = urlLang;
+} else {
+  let saved = null;
+  try { saved = localStorage.getItem("lang"); } catch (e) {}
+  if (saved === "tr" || saved === "en") initial = saved;
+  else if ((navigator.language || "").startsWith("tr")) initial = "tr";
+}
+show(initial, false);
+
+btnEn.onclick = () => show("en", true);
+btnTr.onclick = () => show("tr", true);
+</script>
+
+</body>
+</html>
