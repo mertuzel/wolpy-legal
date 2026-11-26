@@ -1,138 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+<meta charset="UTF-8" />
 
-  <!-- Cache control -->
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Wolpy Support</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <style>
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background-color: #0B1020; color: #F9FAFB; line-height: 1.6; padding: 24px; -webkit-text-size-adjust: 100%; }
-    .container { max-width: 800px; margin: auto; }
-    .lang-switch { text-align: right; margin-bottom: 24px; font-size: 14px; }
-    .lang-switch button { background: none; border: none; color: #F9FAFB; cursor: pointer; margin-left: 8px; opacity: 0.6; font-size: inherit; padding: 8px 4px; }
-    .lang-switch button.active { opacity: 1; font-weight: 600; }
-    h1 { font-size: 28px; margin-bottom: 16px; }
-    h2 { font-size: 18px; margin-top: 24px; margin-bottom: 8px; }
-    h3 { font-size: 16px; margin-top: 18px; margin-bottom: 6px; }
-    p, li { opacity: 0.9; overflow-wrap: anywhere; }
-    p { margin-bottom: 16px; }
-    ul, ol { padding-left: 22px; margin: 0 0 16px; }
-    li { margin-bottom: 6px; }
-    a { color: #8FB3FF; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    code { background: #12182E; padding: 1px 5px; border-radius: 6px; font-size: 0.92em; }
-    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-bottom: 16px; }
-    table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 14px; }
-    th, td { border: 1px solid #26304F; padding: 8px 10px; text-align: left; vertical-align: top; }
-    th { background: #12182E; }
-    .box { background-color: #12182E; padding: 16px; border-radius: 12px; margin-bottom: 16px; }
-    .box a { display: inline-block; margin: 2px 12px 2px 0; }
-    .hidden { display: none; }
-    .updated { margin-top: 40px; font-size: 12px; opacity: 0.5; }
-    mark.ph { background: #FFD54A; color: #1A1A1A; padding: 0 4px; border-radius: 4px; font-size: 0.85em; }
-    mark.flag { background: #3A2F0B; color: #FFD54A; padding: 0 4px; border-radius: 4px; font-style: italic; }
-    .draft-banner { background: #3A2F0B; color: #FFD54A; border: 1px solid #FFD54A; padding: 12px 14px; border-radius: 12px; margin-bottom: 20px; font-size: 14px; }
-    .annex { margin-top: 36px; padding-top: 12px; border-top: 1px solid #26304F; }
-    @media (max-width: 480px) { body { padding: 16px; } h1 { font-size: 24px; } }
-  </style>
+<title>Wolpy Support</title>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  background-color: #0B1020;
+  color: #F9FAFB;
+  line-height: 1.6;
+  padding: 24px;
+}
+
+.container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.lang-switch {
+  text-align: right;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.lang-switch button {
+  background: none;
+  border: none;
+  color: #F9FAFB;
+  cursor: pointer;
+  margin-left: 8px;
+  opacity: 0.6;
+}
+
+.lang-switch button.active {
+  opacity: 1;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+p {
+  opacity: 0.9;
+  margin-bottom: 16px;
+}
+
+.box {
+  background-color: #12182E;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+a {
+  color: #8FB3FF;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.hidden {
+  display: none;
+}
+
+.updated {
+  margin-top: 40px;
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+</style>
+
 </head>
 
 <body>
 
 <div class="container">
 
-  <div class="lang-switch">
-    <button id="btn-en">🇬🇧 English</button>
-    <button id="btn-tr">🇹🇷 Türkçe</button>
-  </div>
+<div class="lang-switch">
+<button id="btn-en">🇬🇧 English</button>
+<button id="btn-tr">🇹🇷 Türkçe</button>
+</div>
 
-  <!-- EN -->
-  <div id="content-en">
-    
-    <h1>Wolpy Support</h1>
+<!-- EN -->
 
-<p>If you need help, want to report a bug or have suggestions, contact us.</p>
-<div class="box"><strong>Email</strong><br><a href="mailto:wolpy.app@gmail.com">wolpy.app@gmail.com</a></div>
-<div class="box"><strong>Privacy, data requests and copyright concerns</strong><br>Write to <a href="mailto:wolpy.app@gmail.com">wolpy.app@gmail.com</a>. Account deletion is done inside the app (Profile → Delete Account): <a data-page="account-deletion.html" href="account-deletion.html">Account &amp; Data Deletion</a></div>
-<div class="box"><strong>Subscriptions &amp; refunds</strong><br>Subscriptions are billed by Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. <a data-page="subscription.html" href="subscription.html">Subscription Terms</a></div>
-<p>Wolpy is published by Mert Uzel, an individual developer.</p>
+<div id="content-en">
 
-    <div class="box">
-      <strong>Legal &amp; support</strong><br>
-      <a data-page="privacy.html" href="privacy.html">Privacy Policy</a><a data-page="kvkk.html" href="kvkk.html">KVKK Notice</a><a data-page="terms.html" href="terms.html">Terms of Use</a><a data-page="subscription.html" href="subscription.html">Subscription Terms</a><a data-page="account-deletion.html" href="account-deletion.html">Account & Data Deletion</a><a data-page="support.html" href="support.html">Support</a>
-    </div>
-  </div>
+<h1>Support</h1>
 
-  <!-- TR -->
-  <div id="content-tr" class="hidden">
-    
-    <h1>Wolpy Destek</h1>
+<p>
+If you need help, want to report a bug or have suggestions, you can contact us.
+</p>
 
-<p>Yardım almak, hata bildirmek veya öneri paylaşmak için bizimle iletişime geçin.</p>
-<div class="box"><strong>E-posta</strong><br><a href="mailto:wolpy.app@gmail.com">wolpy.app@gmail.com</a></div>
-<div class="box"><strong>Gizlilik, veri talepleri ve telif hakkı bildirimleri</strong><br><a href="mailto:wolpy.app@gmail.com">wolpy.app@gmail.com</a> adresine yazın. Hesap silme uygulama içinden yapılır (Profil → Hesabı Sil): <a data-page="account-deletion.html" href="account-deletion.html">Hesap ve Veri Silme</a></div>
-<div class="box"><strong>Abonelikler ve iadeler</strong><br>Abonelikler Apple tarafından faturalandırılır: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. <a data-page="subscription.html" href="subscription.html">Abonelik Koşulları</a></div>
-<p>Wolpy, bireysel geliştirici Mert Uzel tarafından yayımlanır.</p>
+<div class="box">
 
-    <div class="box">
-      <strong>Yasal ve destek</strong><br>
-      <a data-page="privacy.html" href="privacy.html">Gizlilik Politikası</a><a data-page="kvkk.html" href="kvkk.html">KVKK Aydınlatma Metni</a><a data-page="terms.html" href="terms.html">Kullanım Koşulları</a><a data-page="subscription.html" href="subscription.html">Abonelik Koşulları</a><a data-page="account-deletion.html" href="account-deletion.html">Hesap ve Veri Silme</a><a data-page="support.html" href="support.html">Destek</a>
-    </div>
-  </div>
+<strong>Email</strong><br>
 
-  <div class="updated" id="updated-text"></div>
+<a href="mailto:wolpy.app@gmail.com">
+
+wolpy.app@gmail.com
+
+</a>
 
 </div>
 
+<div class="box">
+
+<strong>Legal</strong><br>
+
+<a href="/privacy.html?lang=en">Privacy Policy</a><br>
+
+<a href="/terms.html?lang=en">Terms of Use</a>
+
+</div>
+
+<p>
+We usually respond within a short time.
+</p>
+
+</div>
+
+<!-- TR -->
+
+<div id="content-tr" class="hidden">
+
+<h1>Destek</h1>
+
+<p>
+Yardım almak, hata bildirmek veya öneri paylaşmak için bizimle iletişime geçebilirsiniz.
+</p>
+
+<div class="box">
+
+<strong>E-posta</strong><br>
+
+<a href="mailto:wolpy.app@gmail.com">
+
+wolpy.app@gmail.com
+
+</a>
+
+</div>
+
+<div class="box">
+
+<strong>Yasal</strong><br>
+
+<a href="/privacy.html?lang=tr">Gizlilik Politikası</a><br>
+
+<a href="/terms.html?lang=tr">Kullanım Koşulları</a>
+
+</div>
+
+<p>
+Genellikle kısa süre içinde dönüş yapıyoruz.
+</p>
+
+</div>
+
+<div class="updated" id="updated-text"></div>
+
+</div>
+
+
 <script>
+
 const en = document.getElementById("content-en");
 const tr = document.getElementById("content-tr");
+
 const btnEn = document.getElementById("btn-en");
 const btnTr = document.getElementById("btn-tr");
+
 const updatedText = document.getElementById("updated-text");
-const DRAFT = false;
-const TITLES = { en: 'Wolpy Support', tr: 'Wolpy Destek' };
 
-function setLinks(lang) {
-  document.querySelectorAll("a[data-page]").forEach(a => {
-    a.href = a.dataset.page + "?lang=" + lang;
-  });
+function showEN(save = true) {
+
+en.classList.remove("hidden");
+tr.classList.add("hidden");
+
+btnEn.classList.add("active");
+btnTr.classList.remove("active");
+
+updatedText.textContent = "";
+
+if (save) localStorage.setItem("lang", "en");
+
 }
 
-function show(lang, save) {
-  const isEn = lang === "en";
-  en.classList.toggle("hidden", !isEn);
-  tr.classList.toggle("hidden", isEn);
-  btnEn.classList.toggle("active", isEn);
-  btnTr.classList.toggle("active", !isEn);
-  document.documentElement.lang = lang;
-  document.title = TITLES[lang];
-  updatedText.textContent = DRAFT ? (isEn ? "Draft — not for publication" : "Taslak — yayınlanamaz") : "";
-  setLinks(lang);
-  if (save) { try { localStorage.setItem("lang", lang); } catch (e) {} }
+function showTR(save = true) {
+
+tr.classList.remove("hidden");
+en.classList.add("hidden");
+
+btnTr.classList.add("active");
+btnEn.classList.remove("active");
+
+updatedText.textContent = "";
+
+if (save) localStorage.setItem("lang", "tr");
+
 }
 
-const urlLang = new URLSearchParams(window.location.search).get("lang");
-let initial = "en";
-if (urlLang === "tr" || urlLang === "en") {
-  initial = urlLang;
+const params = new URLSearchParams(window.location.search);
+const urlLang = params.get("lang");
+
+if (urlLang === "tr") {
+
+showTR(false);
+
+} else if (urlLang === "en") {
+
+showEN(false);
+
 } else {
-  let saved = null;
-  try { saved = localStorage.getItem("lang"); } catch (e) {}
-  if (saved === "tr" || saved === "en") initial = saved;
-  else if ((navigator.language || "").startsWith("tr")) initial = "tr";
-}
-show(initial, false);
 
-btnEn.onclick = () => show("en", true);
-btnTr.onclick = () => show("tr", true);
+const savedLang = localStorage.getItem("lang");
+
+if (savedLang === "tr") {
+
+showTR(false);
+
+} else if (savedLang === "en") {
+
+showEN(false);
+
+} else {
+
+const browserLang = navigator.language || navigator.userLanguage;
+
+if (browserLang && browserLang.startsWith("tr")) {
+
+showTR(false);
+
+} else {
+
+showEN(false);
+
+}
+
+}
+
+}
+
+btnEn.onclick = () => showEN(true);
+btnTr.onclick = () => showTR(true);
+
 </script>
+
 
 </body>
 </html>
